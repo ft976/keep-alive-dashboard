@@ -62,4 +62,4 @@ To ensure **100% uptime** for your other projects, it is recommended to host *th
 
 ---
 
-Built with ❤️ using Google AI Studio.
+Built by Rehan97.

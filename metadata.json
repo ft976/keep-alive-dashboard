@@ -1,6 +1,6 @@
 {
-  "name": "Server Keep-Alive Dashboard",
-  "description": "A dashboard to keep Render and other free-tier servers awake by periodically pinging them.",
+  "name": "Keep-Alive Dashboard",
+  "description": "Prevent sleeping on Render, Railway, and more with scheduled pings.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }

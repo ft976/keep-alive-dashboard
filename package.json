@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "keep-alive-dashboard",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "author": "Rehan97 <rehan515ahmad@gmail.com>",
+  "description": "A modern dashboard to prevent free-tier services from sleeping by sending periodic keep-alive pings.",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
