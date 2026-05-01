@@ -1,0 +1,6 @@
+{
+  "name": "Server Keep-Alive Dashboard",
+  "description": "A dashboard to keep Render and other free-tier servers awake by periodically pinging them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
